@@ -1,5 +1,7 @@
 # Persqo MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yaakovtzedek-persqo-mcp-69d9d7b1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yaakovtzedek-persqo-mcp-69d9d7b1)
+
 AI personas test your web app like real users, then hand your coding agent ready-to-paste fix prompts.
 
 [Persqo](https://persqo.com) runs AI personas (first-time visitor, impatient mobile user, accessibility-dependent user, and more) through your live or preview site in a real browser. Every run gives you step-by-step recordings, screenshots, and prioritized findings. This MCP server lets Claude, Claude Code, Cursor, Codex, and any MCP client start a test, wait for it, read findings, and pull a fix prompt straight into the session.
